@@ -15,7 +15,7 @@ Key facts:
 ## Links
 
 - [Mltply website](https://mltply.thechels.uk/): the official marketing site
-- [App Store](https://apps.apple.com/gb/app/mltply-math-quiz-for-kids/id6747147316): download the app
+- [App Store](https://apps.apple.com/gb/app/mltply-math-quiz-for-kids/id6747147316?pt=127889770&ct=marketing&mt=8): download the app
 - [Printable workbooks on Gumroad](https://shop.thechels.uk)
 - [Printable workbooks on Etsy](https://www.etsy.com/shop/thechelsuk)
 - [Source code](https://github.com/thechelsuk/com.uk.thechels.mltply)
