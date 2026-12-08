@@ -19,6 +19,14 @@ Instant PDF downloads that follow England's national curriculum, starring Buddy 
 
 Get them from the [Gumroad store](https://shop.thechels.uk) or the [Etsy shop](https://www.etsy.com/shop/thechelsuk) (single workbooks from £4.79, the Years 1 to 7 bundle £17.99).
 
+## Paperback workbooks
+
+Three full-colour A4 paperbacks on Amazon UK (affiliate links: as an Amazon Associate I earn from qualifying purchases):
+
+- [Mltply Number Workbook](https://www.amazon.co.uk/dp/B0HT3Y25DD?tag=thechelsuk0f-21): Years 1 to 4, 120 pages
+- [Mltply SATs Arithmetic](https://www.amazon.co.uk/dp/B0HTFJ6GWQ?tag=thechelsuk0f-21): Year 6, 56 pages
+- [Mltply Fractions, Squares, Cubes & Roots](https://www.amazon.co.uk/dp/B0HTSY8DLX?tag=thechelsuk0f-21): Years 1 to 7, 64 pages
+
 ## The free app
 
 Buddy asks, your child answers, in a chat. Free on the [App Store](https://apps.apple.com/gb/app/mltply-math-quiz-for-kids/id6747147316), with no ads, no sign-up, no in-app purchases and no data sharing. [Privacy policy](https://thechels.uk/app/privacy).

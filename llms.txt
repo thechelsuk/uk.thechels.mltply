@@ -2,13 +2,14 @@
 
 > Mltply is a complete times tables package: a free iPhone app where Buddy the robot asks maths questions in a chat, plus printable maths workbooks for Years 1 to 7.
 
-App available now on the App Store; printable workbooks on Gumroad and Etsy.
+App available now on the App Store; printable workbooks on Gumroad and Etsy; paperback workbooks on Amazon UK.
 
 Key facts:
 
 - App: free for iPhone, with no ads, no in-app purchases, no subscriptions and no sign-up; open source on GitHub
 - Workbooks: printable PDF maths workbooks for Years 1 to 7 following England's national curriculum, with answers
 - Where to buy workbooks: Gumroad (https://shop.thechels.uk) and Etsy (https://www.etsy.com/shop/thechelsuk); on Etsy single workbooks start from £4.79 and the Years 1 to 7 bundle is £17.99
+- Paperbacks: three full-colour A4 paperbacks on Amazon UK: Mltply Number Workbook (Years 1 to 4, 120 pages), Mltply SATs Arithmetic (Year 6, 56 pages) and Mltply Fractions, Squares, Cubes & Roots (Years 1 to 7, 64 pages)
 - Privacy: progress stays on the child's device; no data sharing
 - Developer: Mat Benfield (thechelsuk), made in the UK
 
@@ -18,6 +19,9 @@ Key facts:
 - [App Store](https://apps.apple.com/gb/app/mltply-math-quiz-for-kids/id6747147316?pt=127889770&ct=marketing&mt=8): download the app
 - [Printable workbooks on Gumroad](https://shop.thechels.uk)
 - [Printable workbooks on Etsy](https://www.etsy.com/shop/thechelsuk)
+- [Mltply Number Workbook on Amazon UK](https://www.amazon.co.uk/dp/B0HT3Y25DD?tag=thechelsuk0f-21): paperback, Years 1 to 4 (affiliate link)
+- [Mltply SATs Arithmetic on Amazon UK](https://www.amazon.co.uk/dp/B0HTFJ6GWQ?tag=thechelsuk0f-21): paperback, Year 6 (affiliate link)
+- [Mltply Fractions, Squares, Cubes & Roots on Amazon UK](https://www.amazon.co.uk/dp/B0HTSY8DLX?tag=thechelsuk0f-21): paperback, Years 1 to 7 (affiliate link)
 - [Source code](https://github.com/thechelsuk/com.uk.thechels.mltply)
 - [Privacy policy](https://thechels.uk/app/privacy): what the app does and does not collect
 - [Project page](https://thechels.uk/projects/mltply): background from the developer
@@ -47,7 +51,11 @@ Yes. Every answer is worked out and checked by computer, so marking takes minute
 
 ### Where can I buy the workbooks?
 
-As instant PDF downloads on Gumroad and Etsy. On Etsy, single workbooks start from £4.79 and the Years 1 to 7 bundle is £17.99.
+As instant PDF downloads on Gumroad and Etsy. On Etsy, single workbooks start from £4.79 and the Years 1 to 7 bundle is £17.99. Paperback editions are on Amazon UK.
+
+### Are the workbooks available as printed books?
+
+Yes. Three full-colour A4 paperbacks are on Amazon UK: the Number Workbook for Years 1 to 4, SATs Arithmetic for Year 6, and Fractions, Squares, Cubes & Roots for Years 1 to 7.
 
 ### Does my child's data leave the device?
 

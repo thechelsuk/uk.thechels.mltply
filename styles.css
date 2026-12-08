@@ -43,10 +43,10 @@ h1,h2,h3{font-weight:800}
 .section-intro p:last-child{color:var(--muted);font-size:18px}
 h2{font-size:clamp(32px,5vw,54px);line-height:1.08;margin-bottom:16px;letter-spacing:-.01em}
 .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.feature{padding:26px;border-radius:22px;background:var(--card);border:1px solid var(--line);box-shadow:0 8px 24px rgba(42,36,32,.05)}
-.feature:nth-child(3n+1){border-top:6px solid var(--green)}
-.feature:nth-child(3n+2){border-top:6px solid var(--yellow)}
-.feature:nth-child(3n){border-top:6px solid var(--orange)}
+.feature{padding:26px;border-radius:22px;background:var(--card);border:3px solid var(--accent,var(--line))}
+.feature:nth-child(3n+1){--accent:var(--green)}
+.feature:nth-child(3n+2){--accent:var(--yellow)}
+.feature:nth-child(3n){--accent:var(--orange)}
 .feature h3{font-size:21px;margin:12px 0 8px;line-height:1.2}
 .feature p{margin:0;color:var(--muted);font-size:16px}
 .badge{display:inline-flex;align-items:center;justify-content:center;min-width:56px;height:56px;padding:0 14px;border-radius:18px;background:var(--cream);font-size:22px;font-weight:800;color:var(--orange-dk)}
@@ -113,6 +113,16 @@ h2{font-size:clamp(32px,5vw,54px);line-height:1.08;margin-bottom:16px;letter-spa
 .tick-list li::before{content:"✓";position:absolute;left:0;font-weight:800}
 .price-note{font-weight:700}
 @media (max-width:960px){.two-up{grid-template-columns:1fr}}
+.book-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.book-card{display:flex;flex-direction:column;padding:24px;border-radius:24px;background:var(--card);border:1px solid var(--line);box-shadow:0 8px 24px rgba(42,36,32,.05)}
+.book-card img{display:block;width:100%;max-width:260px;margin:0 auto 22px;border-radius:4px 10px 10px 4px;box-shadow:0 22px 44px rgba(42,36,32,.22)}
+.book-meta{margin:0 0 6px;color:var(--orange-dk);font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.book-card h3{font-size:21px;margin:0 0 8px;line-height:1.2}
+.book-card p:not(.book-meta){margin:0 0 20px;color:var(--muted);font-size:16px}
+.book-card .button{margin-top:auto;align-self:flex-start}
+.affiliate-note{margin:18px 0 0;color:var(--muted);font-size:14px}
+@media (max-width:960px){.book-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.book-grid{grid-template-columns:1fr}}
 
 /* FAQ */
 .faq {
